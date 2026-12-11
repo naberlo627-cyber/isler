@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naturation Studio — Küçük İşletme Siteleri</title>
+<meta name="description" content="Küçük işletmeler için tek sayfa, hızlı ve mobil uyumlu web siteleri. Torbalı, İzmir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --zemin:#F4F1E9; --kagit:#FBF9F3; --murekkep:#141109; --soluk:#5C574B;
+  --cizgi:rgba(20,17,9,.14); --vurgu:#8A6A3B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--zemin);color:var(--murekkep);font-family:"Instrument Sans",system-ui,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.sar{max-width:1080px;margin:0 auto;padding:0 28px}
+header{border-bottom:1px solid var(--cizgi)}
+.ust{display:flex;justify-content:space-between;align-items:center;padding:22px 0;flex-wrap:wrap;gap:12px}
+.marka{font-family:Fraunces,Georgia,serif;font-size:22px;letter-spacing:-.01em}
+.marka i{font-style:italic;color:var(--vurgu);font-size:15px;margin-left:6px}
+.yer{font-size:13px;color:var(--soluk);letter-spacing:.04em;text-transform:uppercase}
+.hero{padding:84px 0 64px;border-bottom:1px solid var(--cizgi)}
+.hero h1{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(34px,5.4vw,62px);
+  line-height:1.04;letter-spacing:-.02em;max-width:16ch}
+.hero h1 em{font-style:italic;color:var(--vurgu)}
+.hero p{margin-top:22px;max-width:52ch;color:var(--soluk);font-size:17px}
+.isler{padding:64px 0}
+.isler h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(24px,3.2vw,34px);
+  letter-spacing:-.01em;margin-bottom:8px}
+.isler .alt{color:var(--soluk);font-size:15px;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.kart{display:block;background:var(--kagit);border:1px solid var(--cizgi);border-radius:14px;
+  padding:24px;text-decoration:none;color:inherit;transition:transform .18s ease,border-color .18s ease}
+.kart:hover{transform:translateY(-3px);border-color:rgba(20,17,9,.32)}
+.kart .sektor{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--vurgu)}
+.kart h3{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:23px;margin:10px 0 6px;letter-spacing:-.01em}
+.kart p{font-size:14.5px;color:var(--soluk)}
+.kart .git{margin-top:16px;font-size:13.5px;font-weight:500;border-top:1px solid var(--cizgi);padding-top:12px}
+.kart .git span{color:var(--vurgu)}
+.not{padding:56px 0 72px;border-top:1px solid var(--cizgi)}
+.not h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(22px,2.8vw,30px);margin-bottom:18px}
+.not ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.not li{background:var(--kagit);border:1px solid var(--cizgi);border-radius:12px;padding:18px 20px;font-size:14.5px}
+.not li b{display:block;font-family:Fraunces,Georgia,serif;font-weight:400;font-size:17px;margin-bottom:4px}
+footer{border-top:1px solid var(--cizgi);padding:26px 0 40px;font-size:13.5px;color:var(--soluk);
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="sar ust">
+    <div class="marka">Naturation <i>studio</i></div>
+    <div class="yer">Torbalı · İzmir</div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="sar">
+    <h1>Küçük işletme için <em>tek sayfa</em> site.</h1>
+    <p>Kuaför, güzellik merkezi, diyetisyen, saç merkezi. Fotoğraf, hizmet, adres, telefon ve
+       randevu formu — hepsi tek sayfada. Telefonda hızlı açılır, kurulum gerekmez.</p>
+  </div>
+</section>
+
+<section class="isler">
+  <div class="sar">
+    <h2>Örnek çalışmalar</h2>
+    <p class="alt">Her biri sıfırdan, işletmenin kendi fotoğraf ve bilgileriyle hazırlandı. Tıklayın, açılır.</p>
+    <div class="grid">
+      <a class="kart" href="dermami/">
+        <div class="sektor">Saç merkezi</div>
+        <h3>Dermami</h3>
+        <p>Saç sağlığı ve güçlendirme. Mezoterapi, ışık bakımı, saç vitamin.</p>
+        <div class="git">Siteye bak <span>→</span></div>
+      </a>
+      <a class="kart" href="enza/">
+        <div class="sektor">Güzellik merkezi</div>
+        <h3>Enza</h3>
+        <p>Lazer epilasyon ve cilt bakımı. Konak, İzmir.</p>
+        <div class="git">Siteye bak <span>→</span></div>
+      </a>
+      <a class="kart" href="lina/">
+        <div class="sektor">Güzellik merkezi</div>
+        <h3>Lina Derma</h3>
+        <p>Lazer epilasyon ve cilt bakımı. Torbalı, İzmir.</p>
+        <div class="git">Siteye bak <span>→</span></div>
+      </a>
+      <a class="kart" href="dilara/">
+        <div class="sektor">Güzellik merkezi</div>
+        <h3>Dilara Toprak</h3>
+        <p>Cilt bakımı, tırnak ve makyaj. Torbalı, İzmir.</p>
+        <div class="git">Siteye bak <span>→</span></div>
+      </a>
+      <a class="kart" href="slimworld/">
+        <div class="sektor">Kilo kontrol merkezi</div>
+        <h3>Slimworld</h3>
+        <p>Bölgesel incelme ve vücut şekillendirme. Bayraklı, İzmir.</p>
+        <div class="git">Siteye bak <span>→</span></div>
+      </a>
+      <a class="kart" href="simay/">
+        <div class="sektor">Diyetisyen</div>
+        <h3>Dyt. Simay Kurt</h3>
+        <p>Beslenme danışmanlığı. Torbalı, İzmir.</p>
+        <div class="git">Siteye bak <span>→</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="not">
+  <div class="sar">
+    <h2>Nasıl çalışıyorum</h2>
+    <ul>
+      <li><b>Tek dosya</b>Sunucu, panel, bakım derdi yok. Dosyayı veririm, site çalışır.</li>
+      <li><b>Hızlı</b>Bir işletme sitesi 1-2 günde çıkar. Revizyon aynı gün.</li>
+      <li><b>Mobil öncelikli</b>Telefonda açılır, WhatsApp ve arama butonu hazır.</li>
+      <li><b>Taşeron</b>Ajanslarla parça iş olarak çalışabilirim. Müşteri sizin, iş benim.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="sar" style="display:flex;justify-content:space-between;width:100%;gap:12px;flex-wrap:wrap">
+    <span>Naturation Studio</span>
+    <span>Torbalı, İzmir</span>
+  </div>
+</footer>
+
+</body>
+</html>
